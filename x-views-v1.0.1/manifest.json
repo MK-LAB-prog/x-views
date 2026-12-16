@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "推特浏览数",
+  "version": "1.0.1",
+  "description": "在 X 时间线每条帖子底部直接显示浏览数，不用点开帖子。",
+  "icons": {"16":"icons/icon16.png","32":"icons/icon32.png","48":"icons/icon48.png","128":"icons/icon128.png"},
+  "content_scripts": [{
+    "matches": ["https://x.com/*","https://twitter.com/*","https://pro.x.com/*"],
+    "js": ["main.js"],
+    "run_at": "document_start",
+    "world": "MAIN",
+    "all_frames": false
+  }]
+}
